@@ -11,12 +11,12 @@ import { MenuSection } from '@/components/sections/MenuSection'
 import { FinalCtaSection } from '@/components/sections/FinalCtaSection'
 import { OrderDrawer } from '@/components/order/OrderDrawer'
 import { useLanguage } from '@/i18n/useLanguage'
-import { hasSeenIntro } from '@/lib/motion'
 import { useScrollReveal } from '@/hooks/useScrollReveal'
 
 export default function App() {
   const { t } = useLanguage()
-  const [showIntro, setShowIntro] = useState(() => !hasSeenIntro())
+  // The entrance plays on every page load (refresh), by design.
+  const [showIntro, setShowIntro] = useState(true)
 
   useScrollReveal()
 

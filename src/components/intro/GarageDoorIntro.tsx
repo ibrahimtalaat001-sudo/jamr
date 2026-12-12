@@ -1,7 +1,7 @@
 import { useCallback, useLayoutEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { useLanguage } from '@/i18n/useLanguage'
-import { markIntroSeen, prefersReducedMotion } from '@/lib/motion'
+import { prefersReducedMotion } from '@/lib/motion'
 
 const SLAT_COUNT = 15
 
@@ -32,7 +32,6 @@ export function GarageDoorIntro({ onDone }: GarageDoorIntroProps) {
   const finish = useCallback(() => {
     if (finished.current) return
     finished.current = true
-    markIntroSeen()
     document.body.style.overflow = ''
     onDone()
   }, [onDone])

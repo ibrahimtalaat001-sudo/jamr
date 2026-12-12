@@ -46,7 +46,7 @@ docs/
 scripts/fetch-fonts.mjs    Google Fonts downloader
 src/
   components/
-    intro/                 GarageDoorIntro (once per session)
+    intro/                 GarageDoorIntro (plays on every page load)
     orbit/                 BurgerOrbit + OrbitBurger (elliptical drag carousel)
     layout/                Navbar, MobileNav, LanguageSwitcher, Footer
     sections/              Hero, Signature, Menu, Story, Ingredients, Final CTA, Marquee
